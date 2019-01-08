@@ -41,3 +41,11 @@ Para ello, abriremos Anypoint Studio y seleccionaremos el menú _Windows->Prefer
 En esta pantalla donde podremos configurar el entorno, buscaremos la opción Maven.
 
 ![anypointmaven](images/preferencesmaven.png)
+
+En ella, veremos que hay una opción que nos pide la ruta de instalación del home de Maven; pulsaremos el botón browse y seleccioanaremos la ruta de maven.
+
+Pulsaremos OK y ya podremos utilizar maven con Anypoint Studio.
+
+Sin embargo, para tener todas las funcionalidades del proyecto, necesitaremos configurar Maven para poder utilizarlo desde la consola de comandos; por lo que necesitaremos configurar Maven en nuestro PATH.
+
+En el siguiente [enlace](https://maven.apache.org/install.html) podéis encontrar como hacerlo.
