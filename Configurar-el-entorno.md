@@ -1,0 +1,1 @@
+En este apartado, veremos como configurar el entorno para poder ejecutar este proyecto.
