@@ -14,4 +14,14 @@ Para importar el proyecto desde _Anypoint_ usaremos el menú File->import...
 
 En esta pantalla, buscaremos la opción de importar un proyecto Maven (_Maven based mule project_), y pulsaremos siguiente.
 
-![import maven](imagenes/importarmaven.png)
+![import maven](images/importarmaven.png)
+
+Una vez pulsado siguiente nos preguntará donde se encuentra el fichero pom.xml; pulsaremos el botón y seleccionaremos la carpeta donde se encuentra el pom.xml del proyecto mule (que es una subcarpeta llamada pfcMini2018; si ha descargado directamente el proyecto con git estará en pfcmini2018/pfcmini2018).
+
+![import pom](images/importarpom.png)
+
+Una vez hecho esto ya podremos utilizar el proyecto maven una vez ha terminado de construir dicho proyecto.
+
+Es muy probable que le de errores de compilación; esto se debe a que hay que compilar e instalar aún el resto de proyectos.
+
+Esto lo abordaremos en el siguiente apartado.
