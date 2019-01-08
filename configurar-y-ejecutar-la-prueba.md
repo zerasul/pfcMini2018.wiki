@@ -1,4 +1,4 @@
-#Configurar y ejecutar el proyecto
+# Configurar y ejecutar el proyecto
 
 Tras tener ya todo el proyecto compilado, ya podremos pasar a ejecutar nuestro proyecto. 
 
